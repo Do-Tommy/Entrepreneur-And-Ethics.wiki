@@ -1,7 +1,7 @@
 # Business Plan 
 
 ## Company Name 
-# EDITH GLASSES
+### EDITH GLASSES
 ## Long term vision statement
 ## External opportunities
 ## Teams
