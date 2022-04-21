@@ -29,5 +29,5 @@
 # Experimentation & Priorities 
 ## Experimentation 
 ## Priorities
-
+We will first be testing how many people click on our influencer affiliate codes and we will monitor website traffic to determine whether our post meets our goals
 # Presentation 
