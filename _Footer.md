@@ -28,6 +28,18 @@ At EDITH we imagine a future where needless time spent looking down at your phon
 
 # Ethics Policy
 ## Core Items
+1.Build trust with the consumer.
+a.We want the people that use our product to feel like they are able to trust the
+company that they are using everyday. The user should feel like they know what
+data we are using and that we are protecting their privacy.
+2.User safety
+a.Our company aims to protect the users safety at all times when using the smart
+glasses. We want the glasses to extend the users reality and enhance their
+experience with the world
+3.Company transparency
+a.We want our users to know every intent about the product and company they are
+supporting. Any information that users request about them or any company policy
+changes will be easily shown to the users.
 ## Board 
 
 # Experimentation & Priorities 
