@@ -63,7 +63,7 @@ changes will be easily shown to the users.
 
 4.Potential customers we will involve are most likely social media influencers. Many social media influencers tend to have a huge audience combined through multiple platforms such as Instagram , Twitter, Facebook and Tik Tok. We will also be able to involve potential customers by creating school events because there will be a large diverse group of people that can give good feedback. Every student loves free stuff.
 
-5>To gauge our OKR and metrics, we will view the amount of users that click the social media influencers affiliate codes. We will monitor website traffic every time a social media post occurs to see if it reaches our goals. Measuring user signups will also be critical. Student interactions will also be a good measure since we are physically able to account for student signups.
+5.To gauge our OKR and metrics, we will view the amount of users that click the social media influencers affiliate codes. We will monitor website traffic every time a social media post occurs to see if it reaches our goals. Measuring user signups will also be critical. Student interactions will also be a good measure since we are physically able to account for student signups.
 
 ## Priorities
 We will first be testing how many people click on our influencer affiliate codes and we will monitor website traffic to determine whether our post meets our goals
