@@ -32,10 +32,12 @@ At EDITH we imagine a future where needless time spent looking down at your phon
     * We want the people that use our product to feel like they are able to trust the
 company that they are using everyday. The user should feel like they know what
 data we are using and that we are protecting their privacy.
+
 2.User safety
     * Our company aims to protect the users safety at all times when using the smart
 glasses. We want the glasses to extend the users reality and enhance their
 experience with the world
+
 3.Company transparency
     * We want our users to know every intent about the product and company they are
 supporting. Any information that users request about them or any company policy
