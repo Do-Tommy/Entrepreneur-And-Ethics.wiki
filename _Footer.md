@@ -3,7 +3,10 @@
 ## Company Name 
 ### EDITH GLASSES
 ## Long term vision statement
+
 ## External opportunities
+### 
+
 ## Teams
 ## Strategy
 
