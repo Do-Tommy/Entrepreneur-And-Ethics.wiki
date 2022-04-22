@@ -7,7 +7,8 @@
 #### The goal for our company is to create a pair of glasses that have a built in AI, like Alexa or Siri, to be able to advise the wearer on what they require. 
 ### 2. Where did your idea come from ( a class, a job, a need)?
 #### Our idea came from how technology has become easy to access, like smart watches that can monitor your heart rate, as well as keep track of your reminders. 
-### 3. * What will this do to help?
+### 3. 
+* What will this do to help?
 * How can our startup impact the health of our users?
 * Why we want to create this? 
  
