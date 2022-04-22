@@ -3,7 +3,7 @@
 ## Company Name 
 ### EDITH GLASSES
 ## Long term vision statement
-1. Expected goals?
+### 1. Expected goals?
 #### The goal for our company is to create a pair of glasses that have a built in AI, like Alexa or Siri, to be able to advise the wearer on what they require. 
 2. Our idea came from how technology has become easy to access, like smart watches that can monitor your heart rate, as well as keep track of your reminders. 
 3. What the glasses will do is provide a feature where an AI is linked with the glasses. With the built-in AI, the user will be able to do all the tasks that a normal AI, like Alexa or Siri, can do. We would have built in speakers near the back of the temples to communicate with the user, as well as a built-in microphone either at the base of the rims of the frame or the base of the nose pad. (We would have a built-in camera at the bridge of the glasses to monitor what the user can see. [Unethical to privacy.])
