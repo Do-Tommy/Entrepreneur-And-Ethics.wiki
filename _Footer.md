@@ -4,7 +4,7 @@
 ### EDITH GLASSES
 ## Long term vision statement
 1. what are the goals?
-# The goal for our company is to create a pair of glasses that have a built in AI, like Alexa or Siri, to be able to advise the wearer on what they require. 
+## The goal for our company is to create a pair of glasses that have a built in AI, like Alexa or Siri, to be able to advise the wearer on what they require. 
 2. Our idea came from how technology has become easy to access, like smart watches that can monitor your heart rate, as well as keep track of your reminders. 
 3. What the glasses will do is provide a feature where an AI is linked with the glasses. With the built-in AI, the user will be able to do all the tasks that a normal AI, like Alexa or Siri, can do. We would have built in speakers near the back of the temples to communicate with the user, as well as a built-in microphone either at the base of the rims of the frame or the base of the nose pad. (We would have a built-in camera at the bridge of the glasses to monitor what the user can see. [Unethical to privacy.])
  	Our technology glasses would help people by monitoring the sun rays’ effects to the eyes. After the glasses have calculated the sun ray’s harms to the eyes, it would dim the lens to appropriate levels for less strain to the eyes. With the smart glasses we would be able to monitor what the human eyes can see, and what is considered dangerous to the eyes. Our main goal is to ensure the safety of our users from the harms the sun can do to an individual. The built-in AI is an added extra that can help with quick references or help with planning a schedule. 
