@@ -20,7 +20,12 @@
 We imagine that our glasses will be able to pair with existing smart devices such as Amazon Alexa and Google Home or voice assistants such as Siri or Cortana. Our device will integrate with these systems so that it can use features attached to these systems, in the case of a smart home environment it will be able to do tasks like turning off the lights. One goal tied to this would be to get some kind of certification from the companies so that we can advertise our device as not only being compatible with these systems but also certified by the company.
 
 ## Teams
-### ![Steven](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/210372004_190471736374604_5230958717432748370_n.jpg)
+
+![Steven](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/210372004_190471736374604_5230958717432748370_n.jpg)
+![Tommy](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/IMG_8437%20(1).jpg)
+![Jaden](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/jrege.jpg)
+![Michael](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/photo.jpg)
+
 ## Strategy
 
 ### Our strategy for the next 3-5 years is to become a device that is used everyday like an applewatch.
