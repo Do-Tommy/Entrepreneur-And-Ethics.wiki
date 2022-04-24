@@ -23,10 +23,10 @@ We imagine that our glasses will be able to pair with existing smart devices suc
 
 ## Teams
 
-![Steven](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/210372004_190471736374604_5230958717432748370_n.jpg)
-![Tommy](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/IMG_8437%20(1).jpg)
-![Jaden](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/jrege.jpg)
-![Michael](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/photo.jpg)
+![Steven](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/210372004_190471736374604_5230958717432748370_n.jpg)<br>
+![Tommy](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/IMG_8437%20(1).jpg)<br>
+![Jaden](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/jrege.jpg)<br>
+![Michael](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/photo.jpg)<br>
 
 ## Strategy
 
