@@ -1,4 +1,4 @@
-# Business Plan 
+# Item 1: Business Plan 
 
 ## Company Name 
 
@@ -49,7 +49,7 @@ My name is Michael Conant and I work for the EDITH company. I am a Computer Scie
 ## who needs a iphone when you have these glasses?
 
 
-# Cultural Policy 
+# Item 2: Cultural Policy 
 #
 At EDITH we imagine a future where needless time spent looking down at your phone can be spent looking ahead. Your life should not be controlled by technology, technology should help you experience more in life. Innovation should not take time away from your life but give you more time with what truly matters in life such as friends and family. We want you to experience life without distraction and without losing the convenience of modern technology. We believe in innovation and family life. We fear a future where our time is taken away by menial tasks. We seek a future where these menial tasks can be done in a simpler way while not even taking your eyes away from what matters. With our EDITH glasses users will be able take their eyes away from their screens while still having access to technology with our hands free assistant. With our EDITH glasses we know that it is possible to stay connected to technology while staying connected to what is right in front of you. In summary, at EDITH we want you to focus on life.
 ## Core Values
@@ -63,8 +63,8 @@ At EDITH we imagine a future where needless time spent looking down at your phon
 * We want you to focus on life.
 
 
-# Ethics Policy #
-## Core Items ##
+# Item 3: Ethics Policy
+## Core Items
 1. Build trust with the consumer.
     * We want the people that use our product to feel like they are able to trust the
 company that they are using everyday. The user should feel like they know what
@@ -81,7 +81,7 @@ changes will be easily shown to the users.
 
 
 
-# Experimentation & Priorities 
+# Item 4: Experimentation & Priorities 
 ## Experimentation 
 1. As a cheap prototype design for our glasses we would use a normal pair of glasses, attach a separate device that can fit properly along the frame to show a separate visual display in front of the lens. 
 
