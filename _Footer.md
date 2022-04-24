@@ -24,9 +24,13 @@ We imagine that our glasses will be able to pair with existing smart devices suc
 ## Teams
 
 ![Steven](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/210372004_190471736374604_5230958717432748370_n.jpg)<br>
+My name is Steven Tran and I am employed in EDITH company. I am a Computer Science transfer student at CSU East Bay. I will be in charge of our Long-Term Vision Statement, finding 3 people to be on our board, as well as assisting in the experimentation of our product. Strengths that I retain are discipline, enthusiasm, and versatility. 
 ![Tommy](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/IMG_8437%20(1).jpg)<br>
+My name is Tommy Do and I am one of the people in the EDITH company. I am a fourth year Computer Science student at CSU Eastbay. I focus on Web Development. I a believe that everything needs a frontend for people to see and that will be a key development factor in making our smart glasses user friendly. I will be an expert planner and leader for this company. 
 ![Jaden](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/jrege.jpg)<br>
+My name is Jaden Rege and I work in the EDITH company. I am a second year Computer Science Student at CSU Eastbay. I will be focusing on experimentation and priorities and the slogan. Some strengths of mine are responsibility and efficiency.
 ![Michael](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/photo.jpg)<br>
+My name is Michael Conant and I work for the EDITH company. I am a Computer Science major at California State University. I have been programming for over five years now. I have experience using C++, java, python, and javascript for classes and personal projects. I will be focusing on external opportunities, our cultural policy and the core items for our ethics policy. One of the strengths I bring to the company is his experience using APIs for personal projects. 
 
 ## Strategy
 
