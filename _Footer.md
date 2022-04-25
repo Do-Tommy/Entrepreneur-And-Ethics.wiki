@@ -53,14 +53,16 @@ My name is Michael Conant and I work for the EDITH company. I am a Computer Scie
 #
 At EDITH we imagine a future where needless time spent looking down at your phone can be spent looking ahead. Your life should not be controlled by technology, technology should help you experience more in life. Innovation should not take time away from your life but give you more time with what truly matters in life such as friends and family. We want you to experience life without distraction and without losing the convenience of modern technology. We believe in innovation and family life. We fear a future where our time is taken away by menial tasks. We seek a future where these menial tasks can be done in a simpler way while not even taking your eyes away from what matters. With our EDITH glasses users will be able take their eyes away from their screens while still having access to technology with our hands free assistant. With our EDITH glasses we know that it is possible to stay connected to technology while staying connected to what is right in front of you. In summary, at EDITH we want you to focus on life.
 ## Core Values
-* Friends
-* Family
-* Life
+* Time spent being enjoying life
+* Convenience of modern technology
+* Ease of access 
 ## Motivation 
 * We want you to experience life without distraction and without losing the convenience of modern technology.
 * Take direct focus away from technology while keeping the convenience.
+* Our company loves allowing people to take away their tedious routines or small tasks and let it be automated with our EDITH glasses. 
+* Not being able to enjoy your life due to a smart phone taking up all of your attention is our biggest fear. 
 ## Summary
-* We want you to focus on life.
+* Focusing on life's moments. 
 
 
 # Item 3: Ethics Policy
