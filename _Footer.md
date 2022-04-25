@@ -58,9 +58,9 @@ At EDITH we imagine a future where needless time spent looking down at your phon
 * Ease of access 
 ## Motivation 
 * We want you to experience life without distraction and without losing the convenience of modern technology.
-* Take direct focus away from technology while keeping the convenience.
-* Our company loves allowing people to take away their tedious routines or small tasks and let it be automated with our EDITH glasses. 
-* Not being able to enjoy your life due to a smart phone taking up all of your attention is our biggest fear. 
+* Pushing innovation while keeping a healthy balance between life and technology 
+* At EDITH being the very best version of what you create everyday is what we love to see. 
+* Our biggest fear is losing our core values and shifting into a company that loses innovation and connection with their employees and users
 ## Summary
 * Focusing on life's moments. 
 
