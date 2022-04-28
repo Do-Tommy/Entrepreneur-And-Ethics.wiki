@@ -1,1 +1,1 @@
-Group 3
+Group 3 Entrepreneur-And-Ethics Wiki: Edith Glasses
