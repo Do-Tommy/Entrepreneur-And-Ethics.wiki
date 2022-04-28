@@ -1,2 +1,2 @@
-Welcome to the Entrepreneur-And-Ethics wiki!
+Welcome to the Group 3 Entrepreneur-And-Ethics wiki!
 
