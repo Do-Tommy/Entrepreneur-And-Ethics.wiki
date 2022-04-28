@@ -1,4 +1,4 @@
-* [Business Plan](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/wiki#item-1-business-plan)
+* [Business Plan](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/wiki/Item-1.-Business-Plan)
 * [Cultural Policy](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/wiki#item-2-cultural-policy)
 * [Ethics Policy](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/wiki#item-3-ethics-policy)
 * [Experimentation & Priorities](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/wiki#item-4-experimentation--priorities)
