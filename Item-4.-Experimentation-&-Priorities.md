@@ -1,4 +1,3 @@
-# Item 4: Experimentation & Priorities 
 ![Edith glasses ](https://github.com/Do-Tommy/Entrepreneur-And-Ethics/blob/main/Group%20photos/edithglasses.png)
 ## Experimentation 
 1. As a cheap prototype design for our glasses we would use a normal pair of glasses, attach a separate device that can fit properly along the frame to show a separate visual display in front of the lens. 
