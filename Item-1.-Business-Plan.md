@@ -44,4 +44,4 @@ My name is Michael Conant and I work for the EDITH company. I am a Computer Scie
 * The ratio of partner companies we have every year will determine if our key results are successful The main thing that will differentiate us from similar companies is making a smart glasses device meant for the everyday consumer. Other smart devices companies target company employees in order to improve their workflow and efficiency. Google glass markets their glasses towards warehouse workers and employees of the workforce in order to improve their productivity output by reducing the amount of devices they need. EDITH glasses will become an item that reduces your small tasks such as GPS directions, identifying restaurants with yelp, or simple item identification such as image search.
 
 ## Slogan
-who needs a iphone when you have these glasses?
+Who needs a iphone when you have these glasses?
