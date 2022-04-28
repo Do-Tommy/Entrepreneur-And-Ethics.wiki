@@ -1,4 +1,3 @@
-# Item 3: Ethics Policy
 ## Core Items
 1. Build trust with the consumer.
     * We want the people that use our product to feel like they are able to trust the
